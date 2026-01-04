@@ -1,0 +1,9 @@
+{
+  "name": "@ump/shared",
+  "version": "0.1.0",
+  "main": "index.ts",
+  "types": "index.ts",
+  "scripts": {
+    "lint": "echo 'No linting for shared types'"
+  }
+}

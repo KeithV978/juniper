@@ -1,0 +1,11 @@
+{
+  "name": "@ump/database",
+  "version": "0.1.0",
+  "scripts": {
+    "migrate": "node scripts/migrate.js",
+    "seed": "node scripts/seed.js"
+  },
+  "dependencies": {
+    "pg": "^8.10.0"
+  }
+}
